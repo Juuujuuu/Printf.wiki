@@ -1,1 +1,0 @@
-If successful, the total number of characters written is returned. On failure, a negative number is returned.
