@@ -2,6 +2,7 @@
 1 - Comprendre comment fonctionne les arguments va_arg avec stdarg.
 2 - Faire une fonction pour chaque flag qu'ils demandent (%c tu fais un ft_putchar, %s, putstr, %d putnbr, %x hexa etc..)
 3 - Petit parseur dès que l'on voit un  %*, utiliser la fonction adéquate
+Découper les if dans le parser en plein de fonctions pour gagner des lignes 
 4 - retourner le nombre de caractères affichés
 
 
