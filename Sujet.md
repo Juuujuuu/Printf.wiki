@@ -7,7 +7,7 @@ Vous devez gérer les conversions suivantes : cspdiuxX%
 Le prototype de ft_printf devra être int ft_printf(const char *, ...);
 
 
-# Une petite description des conversions requises :
+## # Une petite description des conversions requises :
 * %c imprime un seul caractère.
 * %s imprime une chaîne de caractères.
 * %p L’argument de pointeur void * est imprimé en hexadécimal.
