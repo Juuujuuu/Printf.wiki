@@ -23,3 +23,34 @@ Découper les if dans le parser en plein de fonctions pour gagner des lignes
 > Si j'ai un p : ft_putstr + ft_putnbr_hexa_min (void* en hexadecimal)
 4. va_end 
 5. Retourner "index", soit la longueur print 
+
+
+---
+
+A l'avenir, il serait interessant de placer le compteur dans une structure 👍 
+
+
+EXEMPLE :
+
+1. On definit la structure :
+
+`typedef struct s_printf {`
+    `va_arg list;`
+    `size_t count;`
+`}               t_printf;`
+
+Avec une fonction que l'on peut appeler directement ensuite : 
+
+`t_printf *get_printf()`
+`{`
+    `static t_printf *tf;`
+
+    `if (!tf)`
+    `{`
+        `tf->list = NULL;`
+        `tf->count = 0;`
+    `}`
+    `return (tf);`
+`}`
+
+De cette maniere, on a plus besoin de mettre un "count++;", on appelle juste la fonction get_prinft()
